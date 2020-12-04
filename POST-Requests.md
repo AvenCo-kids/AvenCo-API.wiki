@@ -1,4 +1,4 @@
-# Resume of Story routes
+# Resume of POST requests
 
 On this page you'll find documentation about the following requests:
 - Post a story
