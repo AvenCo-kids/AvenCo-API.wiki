@@ -25,5 +25,7 @@ HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Value: "ok"
+Description: Status of the action
+Value:
+"ok"
 ```
