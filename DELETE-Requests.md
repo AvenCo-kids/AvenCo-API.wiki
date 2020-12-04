@@ -1,7 +1,7 @@
 # Resume of DELETE requests
 
 On this page you'll find documentation about the following requests:
-- [Delete a story](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests#launch-a-story)
+- [Delete a story](https://github.com/AvenCo-kids/AvenCo-API/wiki/DELETE-Requests#delete-a-story)
 
 # Delete a story
 
