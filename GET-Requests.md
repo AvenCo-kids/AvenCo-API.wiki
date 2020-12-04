@@ -1,4 +1,4 @@
-# Resume of Story routes
+# Resume of GET requests
 
 On this page you'll find documentation about the following requests:
 - Launch a story
