@@ -2,6 +2,11 @@
 
 On this page, you'll find references for the following requests in the given sections.
 
+# [Data Models] ()
+
+List of the data models for story routes:
+- [StoryNode]()
+
 # [GET Requests](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests)
 
 List of the GET request(s) for story routes:
