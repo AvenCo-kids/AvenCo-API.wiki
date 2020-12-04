@@ -2,8 +2,8 @@
 
 On this page you'll find documentation about the following requests:
 - [Launch a story](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests#launch-a-story)
-- [Get a story](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests#launch-a-story)
-- [Get the list of stories](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests#launch-a-story)
+- [Get a story](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests#get-a-story)
+- [Get the list of stories](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests#get-the-list-of-stories)
 
 # Launch a story
 
