@@ -30,21 +30,25 @@ Format: JSON
 Description: Story information sent with the id for this story
 Value:
 {
-    hasScript: boolean;
-    script: string;
-    waitTime: number;
-    speach: string;
-    output: [{
-        outputName: string;
-        params: any;
-    }];
-    node: [{
-        inputName: string;
-        params: any;
-        next: StoryNode;
-        tp: boolean;
-        path: string;
-    }]
+    _id: string,
+    name: string,
+    startPoint: {
+        hasScript: boolean;
+        script: string;
+        waitTime: number;
+        speach: string;
+        output: [{
+            outputName: string;
+            params: any;
+        }];
+        node: [{
+            inputName: string;
+            params: any;
+            next: StoryNode;
+            tp: boolean;
+            path: string;
+        }]
+    }
 }
 ```
 
