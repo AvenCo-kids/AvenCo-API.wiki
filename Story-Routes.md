@@ -16,3 +16,12 @@ Type: string
 Definition: id of the story
 ```
 
+
+HTTP response if successfull:
+```
+Code: 200
+Value: "Not implemented"
+```
+
+
+
