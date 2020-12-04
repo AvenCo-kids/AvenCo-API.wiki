@@ -23,6 +23,7 @@ Definition: id of the story
 HTTP response if successful:
 ```
 Code: 200
+Format: Text
 Value: "Not implemented"
 ```
 
@@ -40,10 +41,24 @@ GET http://localhost:3000/story/:storyId
 
 Path params:
 ```
-id:
+storyId:
 Type: string
 Definition: id of a story
 ```
+
+HTTP response if successful:
+```
+Code: 200
+Format: JSON
+Value: Architecture for the given storyId
+```
+
+# Get the list of stories
+
+
+
+
+
 
 
 
