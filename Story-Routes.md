@@ -93,6 +93,22 @@ Format: JSON
 Value: List of names, and ids, for the given params, skip and limit
 ```
 
+# Post a Story
 
+Description:
+Create a story in the database.
+
+
+HTTP request to post a story:
+```
+POST http://localhost:3000/story
+```
+
+Body:
+```
+Body:
+Type: JSON
+Definition: Information about the story
+```
 
 
