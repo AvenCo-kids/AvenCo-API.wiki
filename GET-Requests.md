@@ -61,25 +61,9 @@ Format: JSON
 Description: id, name, and all the nodes of the story sent
 Value:
 {
-    _id: string,
-    name: string,
-    startPoint: {
-        hasScript: boolean;
-        script: string;
-        waitTime: number;
-        speach: string;
-        output: [{
-            outputName: string;
-            params: any;
-        }];
-        node: [{
-            inputName: string;
-            params: any;
-            next: StoryNode;
-            tp: boolean;
-            path: string;
-        }]
-    }
+    _id: ObjectId;
+    name: string;
+    startPoint: StoryNode;
 }
 ```
 
