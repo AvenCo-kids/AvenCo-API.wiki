@@ -4,7 +4,7 @@ On this page, you'll find references for the following requests in the given sec
 
 # [Data Models](https://github.com/AvenCo-kids/AvenCo-API/wiki/Data-Models)
 
-List of the data models for story routes:
+List of the data model(s) for story routes:
 - [StoryNode](https://github.com/AvenCo-kids/AvenCo-API/wiki/Data-Models#storynode)
 
 # [GET Requests](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests)
