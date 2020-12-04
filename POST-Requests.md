@@ -24,10 +24,15 @@ Definition: Information about the story
 ```
 
 HTTP response if successful:
-```
+```json
 Code: 200
 Format: JSON
-Value: Story information sent with the id for this story
+Description: Story information sent with the id for this story
+Value:
+{
+    _id: string,
+    name: string,
+}
 ```
 
 # Post a zip of mp3
