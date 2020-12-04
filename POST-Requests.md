@@ -1,9 +1,9 @@
 # Resume of POST requests
 
 On this page you'll find documentation about the following requests:
-- Post a story
-- Post a zip of mp3
-- Post a zip of scripts
+- [Post a story](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests#launch-a-story)
+- [Post a zip of mp3](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests#launch-a-story)
+- [Post a zip of scripts](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests#launch-a-story)
 
 # Post a Story
 
