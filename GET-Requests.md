@@ -66,6 +66,7 @@ Value:
     startPoint: StoryNode;
 }
 ```
+[Definition of StoryNode](https://github.com/AvenCo-kids/AvenCo-API/wiki/Data-Models#storynode)
 
 # Get the list of stories
 
