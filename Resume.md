@@ -9,14 +9,14 @@ List of the GET request(s) for story routes:
 - [Get a story](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests#launch-a-story)
 - [Get the list of stories](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests#launch-a-story)
 
-# POST Requests
+# [POST Requests](https://github.com/AvenCo-kids/AvenCo-API/wiki/POST-Requests)
 
 List of the POST request(s) for story routes:
 - [Post a story](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests#launch-a-story)
 - [Post a zip of mp3](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests#launch-a-story)
 - [Post a zip of scripts](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests#launch-a-story)
 
-# POST Requests
+# [DELETE Requests](https://github.com/AvenCo-kids/AvenCo-API/wiki/DELETE-Requests)
 
 List of the DELETE request(s) for story routes:
 - [Delete a story](https://github.com/AvenCo-kids/AvenCo-API/wiki/GET-Requests#launch-a-story)
