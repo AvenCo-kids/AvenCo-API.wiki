@@ -31,6 +31,7 @@ HTTP response if successful:
 ```
 Code: 200
 Format: Text
+Description: /!\ WORK IN PROGRESS /!\
 Value: "Not implemented"
 ```
 
@@ -49,13 +50,6 @@ GET http://localhost:3000/story/:storyId
 Path param(s):
 ```
 storyId:
-Value:
-```ts
-[{
-    _id: string,
-    name: string,
-}]
-```
 Type: string
 Definition: id of a story
 ```
@@ -64,7 +58,12 @@ HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Value: Architecture of the story for the given storyId
+Description: Architecture of the story for the given storyId
+Value:
+[{
+    _id: string,
+    name: string,
+}]
 ```
 
 # Get the list of stories
@@ -92,5 +91,10 @@ HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Value: List of names, and ids, for the given params, skip and limit
+Description: List of names, and ids, for the given params, skip and limit
+Value:
+[{
+    _id: string,
+    name: string,
+}]
 ```
