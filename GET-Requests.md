@@ -63,7 +63,7 @@ Value:
 {
     _id: string,
     name: string,
-    {
+    story: {
         hasScript: boolean;
         script: string;
         waitTime: number;
