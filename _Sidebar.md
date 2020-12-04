@@ -6,6 +6,8 @@
 
 [[Resume]]
 
+[[Data Models]]
+
 [[GET Requests]]
 
 [[POST Requests]]
