@@ -50,13 +50,36 @@ HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Value: Architecture for the given storyId
+Value: Architecture of the story for the given storyId
 ```
 
 # Get the list of stories
 
+Description:
+This request returns the list of stories available on the server database.
 
+HTTP request to get the list of the stories:
+```
+GET http://localhost:3000/story?limit=10&skip=0
+```
 
+Query params:
+```
+skip:
+Type: number
+Definition: Offset of the list to give
+
+limit:
+Type: number
+Definition: How much the list can have
+```
+
+HTTP response if successful:
+```
+Code: 200
+Format: JSON
+Value: List of names, and ids, for the given params, skip and limit
+```
 
 
 
