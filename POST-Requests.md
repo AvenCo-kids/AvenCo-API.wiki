@@ -27,7 +27,7 @@ HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Description: Story information sent with the id for this story
+Description: id, name, and all the nodes of the story sent
 Value:
 {
     _id: string,
