@@ -58,7 +58,7 @@ HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Description: Architecture of the story for the given storyId
+Description: id, name, and all the nodes of the story sent
 Value:
 {
     _id: string,
