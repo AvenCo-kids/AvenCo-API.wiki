@@ -2,11 +2,7 @@
 
 [[Home]]
 
-# Routes
-
-[[Story Routes]]
-
-# Story Routes2
+# Story Routes
 
 [[Resume]]
 
