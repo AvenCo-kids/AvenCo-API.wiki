@@ -24,7 +24,7 @@ Definition: Information about the story
 ```
 
 HTTP response if successful:
-```json
+```
 Code: 200
 Format: JSON
 Description: Story information sent with the id for this story
