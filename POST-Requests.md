@@ -35,6 +35,7 @@ Value:
     startPoint: StoryNode;
 }
 ```
+[Definition of StoryNode](https://github.com/AvenCo-kids/AvenCo-API/wiki/Data-Models#storynode)
 
 # Post a zip of mp3
 
