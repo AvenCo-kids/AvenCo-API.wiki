@@ -111,4 +111,10 @@ Type: JSON
 Definition: Information about the story
 ```
 
+HTTP response if successful:
+```
+Code: 200
+Format: JSON
+Value: Story information sent with the id for this story
+```
 
