@@ -2,7 +2,7 @@
 
 On this page, you'll find references for the following requests in the given sections.
 
-# GET Requests
+[# GET Requests](https://waifupics.herokuapp.com/)
 
 List of the GET request(s) for story routes:
 - Launch a story
