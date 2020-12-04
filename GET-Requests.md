@@ -49,6 +49,13 @@ GET http://localhost:3000/story/:storyId
 Path param(s):
 ```
 storyId:
+Value:
+```ts
+[{
+    _id: string,
+    name: string,
+}]
+```
 Type: string
 Definition: id of a story
 ```
