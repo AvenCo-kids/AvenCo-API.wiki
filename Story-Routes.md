@@ -1,3 +1,15 @@
+# Resume of Story routes
+
+On this page you'll find documentation about the following requests:
+- Launch a story
+- Get a story
+- Get the list of stories
+- Post a story
+- Delete a story
+- Post a zip of mp3 for a story
+- Post a zip of scripts for a story
+
+
 # Launch a story
 
 Description:
@@ -80,8 +92,6 @@ Code: 200
 Format: JSON
 Value: List of names, and ids, for the given params, skip and limit
 ```
-
-
 
 
 
