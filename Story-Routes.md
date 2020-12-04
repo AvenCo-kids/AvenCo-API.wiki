@@ -21,7 +21,7 @@ HTTP request to launch a story:
 GET http://localhost:3000/story/launch/:id/:storyId
 ```
 
-Path params:
+Path param(s):
 ```
 id:
 Type: string
@@ -51,7 +51,7 @@ HTTP request to get a story:
 GET http://localhost:3000/story/:storyId
 ```
 
-Path params:
+Path param(s):
 ```
 storyId:
 Type: string
@@ -75,7 +75,7 @@ HTTP request to get the list of the stories:
 GET http://localhost:3000/story?limit=10&skip=0
 ```
 
-Query params:
+Query param(s):
 ```
 skip:
 Type: number
@@ -117,4 +117,25 @@ Code: 200
 Format: JSON
 Value: Story information sent with the id for this story
 ```
+
+# Delete a story
+
+Description:
+Delete a story in the database.
+
+
+HTTP request to post a story:
+```
+DELETE http://localhost:3000/story/:storyId
+```
+
+Path param(s):
+```
+storyId:
+Type: string
+Definition: id of the given story to delete
+```
+
+
+
 
