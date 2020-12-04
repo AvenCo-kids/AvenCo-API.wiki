@@ -60,10 +60,10 @@ Code: 200
 Format: JSON
 Description: Architecture of the story for the given storyId
 Value:
-[{
+{
     _id: string,
     name: string,
-}]
+}
 ```
 
 # Get the list of stories
