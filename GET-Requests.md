@@ -59,14 +59,9 @@ HTTP response if successful:
 Code: 200
 Format: JSON
 Description: id, name, and all the nodes of the story sent
-Value:
-{
-    _id: ObjectId;
-    name: string;
-    startPoint: StoryNode;
-}
+Value: Story
 ```
-[Definition of StoryNode](https://github.com/AvenCo-kids/AvenCo-API/wiki/Data-Models#storynode)
+[Definition of Story](https://github.com/AvenCo-kids/AvenCo-API/wiki/Data-Models#story)
 
 # Get the list of stories
 
@@ -94,9 +89,6 @@ HTTP response if successful:
 Code: 200
 Format: JSON
 Description: List of names, and ids, for the given params, skip and limit
-Value:
-[{
-    _id: string,
-    name: string,
-}]
+Value: [Story]
 ```
+[Definition of Story](https://github.com/AvenCo-kids/AvenCo-API/wiki/Data-Models#story)
