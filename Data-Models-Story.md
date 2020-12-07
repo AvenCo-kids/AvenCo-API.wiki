@@ -1,6 +1,6 @@
 # /!\ WORK IN PROGRESS PAGE /!\
 
-# Data Models
+# Data Models Story
 
 Data models is a page to explain the format of data received on the server.
 
