@@ -17,14 +17,9 @@ Body:
 ```
 Body:
 Type: JSON
-Definition: Information about signup
-Value:
-{
-    "mail": $(Mail),
-    "name": $(Name),
-    "password": $(Password)
-}
+Definition: Signup payload
 ```
+For more information about ``Signup payload``, refer to this [page](https://github.com/AvenCo-kids/AvenCo-API/wiki/Data-Models-User#signup-payload).
 
 HTTP response if successful:
 ```
@@ -46,13 +41,9 @@ Body:
 ```
 Body:
 Type: JSON
-Definition: Information about signup
-Value:
-{
-    "mail": $(Mail),
-    "password": $(Password)
-}
+Definition: Login payload
 ```
+For more information about ``Login payload``, refer to this [page](https://github.com/AvenCo-kids/AvenCo-API/wiki/Data-Models-User#login-payload).
 
 HTTP response if successful:
 ```
