@@ -1,8 +1,8 @@
 # Resume of POST requests
 
 On this page you'll find documentation about the following requests:
-- [Signup]()
-- [Login]()
+- [Signup](https://github.com/AvenCo-kids/AvenCo-API/wiki/POST-Requests-User#signup)
+- [Login](https://github.com/AvenCo-kids/AvenCo-API/wiki/POST-Requests-User#login)
 
 # Signup
 
