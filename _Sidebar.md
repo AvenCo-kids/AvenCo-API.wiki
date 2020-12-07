@@ -8,7 +8,7 @@
 
 [[Data Models Story]]
 
-[[GET Requests]]
+[[GET Requests Story]]
 
 [[POST Requests]]
 
