@@ -10,7 +10,7 @@
 
 [[GET Requests Story]]
 
-[[POST Requests]]
+[[POST Requests Story]]
 
 [[DELETE Requests]]
 
