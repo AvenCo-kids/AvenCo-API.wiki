@@ -57,6 +57,13 @@ Type: file
 Definition: Contains file type and file content
 ```
 
+HTTP response if successful:
+```
+Code: 200
+Format: JSON
+Description: "ok"
+```
+
 # Post a zip of scripts
 
 Description:
@@ -80,4 +87,11 @@ Body:
 Body:
 Type: file
 Definition: Contains file type and file content
+```
+
+HTTP response if successful:
+```
+Code: 200
+Format: JSON
+Description: "ok"
 ```
