@@ -6,7 +6,7 @@
 
 [[Resume Story]]
 
-[[Data Models]]
+[[Data Models Story]]
 
 [[GET Requests]]
 
