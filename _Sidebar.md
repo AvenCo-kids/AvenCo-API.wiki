@@ -13,3 +13,7 @@
 [[POST Requests]]
 
 [[DELETE Requests]]
+
+# User Routes
+
+[[Resume]]
