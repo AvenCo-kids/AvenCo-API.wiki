@@ -2,7 +2,7 @@ Welcome to the AvenCo-API wiki!
 
 
 In this wiki, you can find documentation about:
-- [Story routes](https://github.com/AvenCo-kids/AvenCo-API/wiki/Resume)
+- [Story routes](https://github.com/AvenCo-kids/AvenCo-API/wiki/Resume-Story)
 - [User routes]()
 
 
