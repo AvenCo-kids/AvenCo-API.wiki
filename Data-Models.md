@@ -5,8 +5,8 @@
 Data models is a page to explain the format of data received on the server.
 
 On this page you can find data models of the following models:
+- [Story](https://github.com/AvenCo-kids/AvenCo-API/wiki/Data-Models#story)
 - [StoryNode](https://github.com/AvenCo-kids/AvenCo-API/wiki/Data-Models#storynode)
-- [Story]()
 
 # Story
 ```typescript
