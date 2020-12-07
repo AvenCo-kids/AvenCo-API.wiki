@@ -4,7 +4,7 @@
 
 # Story Routes
 
-[[Resume]]
+[[Resume Story]]
 
 [[Data Models]]
 
