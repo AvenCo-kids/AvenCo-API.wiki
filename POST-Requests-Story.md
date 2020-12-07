@@ -30,7 +30,7 @@ Format: JSON
 Description: id, name, and all the nodes of the story sent
 Value: Story
 ```
-[Definition of Story](https://github.com/AvenCo-kids/AvenCo-API/wiki/Data-Models-Story#story)
+For more information about ``Story``, refer to this [page](https://github.com/AvenCo-kids/AvenCo-API/wiki/Data-Models-User#signup-payload).
 
 # Post a zip of mp3
 
