@@ -12,7 +12,7 @@
 
 [[POST Requests Story]]
 
-[[DELETE Requests]]
+[[DELETE Requests Story]]
 
 # User Routes
 
