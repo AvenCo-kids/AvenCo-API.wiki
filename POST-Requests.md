@@ -28,14 +28,9 @@ HTTP response if successful:
 Code: 200
 Format: JSON
 Description: id, name, and all the nodes of the story sent
-Value:
-{
-    _id: ObjectId;
-    name: string;
-    startPoint: StoryNode;
-}
+Value: Story
 ```
-[Definition of StoryNode](https://github.com/AvenCo-kids/AvenCo-API/wiki/Data-Models#storynode)
+[Definition of Story](https://github.com/AvenCo-kids/AvenCo-API/wiki/Data-Models#story)
 
 # Post a zip of mp3
 
