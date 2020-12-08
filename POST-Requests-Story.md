@@ -61,7 +61,7 @@ HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Description: "ok"
+Description: user's id
 ```
 
 # Post a zip of scripts
